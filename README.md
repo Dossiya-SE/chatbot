@@ -1,5 +1,11 @@
 # Streamlit Chatbot — API Integration Learning Artifact
 
+## Scientific abstract
+
+**Scope and maturity:** Software integration · learning artifact.
+
+Demonstrates a Streamlit interface for external model APIs, session-state management, request construction, and streamed responses. It documents the autoregressive probability concept without implementing model training or inference internals. Production security, domain accuracy, and model evaluation are not established.
+
 <p align="center"><img src="assets/chatbot-probability-architecture.svg" width="100%" alt="Chatbot API, probability and evaluation architecture" /></p>
 
 This repository demonstrates a **Streamlit + external model API integration pattern**: UI, session state, request construction and streamed responses.
