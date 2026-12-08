@@ -22,6 +22,8 @@ That equation explains the probability structure conceptually. **The repository 
 
 The committed code uses a historical hard-coded model configuration and should be checked against current API documentation before execution.
 
+Completed text turns are saved together. API failures and incomplete or empty responses are not committed to session history. Mocked regression tests run without credentials or network access; they do not verify live API compatibility or model quality.
+
 ## Security / evaluation boundary
 
 No API key should be committed. A production system would require secret management, authentication, rate/cost controls, logging/privacy rules, dependency security and systematic model evaluation.
