@@ -1,32 +1,8 @@
-# Streamlit Chatbot — API Integration Learning Artifact
+# Streamlit Chatbot
 
-## Scientific abstract
+A software integration exercise using Streamlit and an external model API. The application handles session state, constructs API requests, streams responses and stores conversation turns.
 
-**Scope and maturity:** Software integration · learning artifact.
-
-Demonstrates a Streamlit interface for external model APIs, session-state management, request construction, and streamed responses. It documents the autoregressive probability concept without implementing model training or inference internals. Production security, domain accuracy, and model evaluation are not established.
-
-## Mathematics shown in the visual
-
-A generic autoregressive factorization is
-
-```math
-p(y_{1:T}\mid x)=\prod_{t=1}^{T}p(y_t\mid x,y_{1:t-1}).
-```
-
-That equation explains the probability structure conceptually. **The repository does not implement model weights, training, attention kernels or inference internals.**
-
-## Implemented path
-
-`user input → Streamlit session state → API client → external model service → streamed response → stored assistant turn`
-
-The committed code uses a historical hard-coded model configuration and should be checked against current API documentation before execution.
-
-## Security / evaluation boundary
-
-No API key should be committed. A production system would require secret management, authentication, rate/cost controls, logging/privacy rules, dependency security and systematic model evaluation.
-
-This repository does **not** establish model training, RAG, agents, production security, factuality, domain accuracy or safety performance.
+## Run locally
 
 ```bash
 python -m venv .venv
@@ -34,3 +10,9 @@ source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run streamlit_app.py
 ```
+
+Check the historical model configuration against current API documentation before running. Keep credentials outside version control.
+
+## Limitations
+
+The project does not implement model training or inference internals. Production authentication, secret management, privacy, rate limits, dependency security and systematic model evaluation remain unverified. No domain accuracy, factuality or safety performance is established.
