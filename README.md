@@ -6,10 +6,6 @@
 
 Demonstrates a Streamlit interface for external model APIs, session-state management, request construction, and streamed responses. It documents the autoregressive probability concept without implementing model training or inference internals. Production security, domain accuracy, and model evaluation are not established.
 
-<p align="center"><img src="assets/chatbot-probability-architecture.svg" width="100%" alt="Chatbot API, probability and evaluation architecture" /></p>
-
-This repository demonstrates a **Streamlit + external model API integration pattern**: UI, session state, request construction and streamed responses.
-
 ## Mathematics shown in the visual
 
 A generic autoregressive factorization is
@@ -38,5 +34,3 @@ source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run streamlit_app.py
 ```
-
-> **Integration evidence is reported as integration evidence—not as original model development.**
